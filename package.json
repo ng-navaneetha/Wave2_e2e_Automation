@@ -1,0 +1,22 @@
+{
+  "name": "wave2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:debug": "playwright test --debug",
+    "test:headed": "playwright test --headed",
+    "test:strategy": "playwright test strategyCreation.spec.js",
+    "test:objectives": "playwright test objectivesKpis.spec.js",
+    "test:e2e": "playwright test e2eFullFlow.spec.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.3",
+    "dotenv": "^16.6.1"
+  }
+}
